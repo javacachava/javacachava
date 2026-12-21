@@ -6,31 +6,30 @@
 <!-- HEADER -->
 <div align="center">
 
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=380&height=40&lines=Hey%21+I%27m+Oliver+Ascencio" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=Hey%21+I%27m+Oliver+Ascencio" alt="Typing SVG" />
-  </picture>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=Hey%21+I%27m+Oliver+Ascencio"
+    alt="Hey! I'm Oliver Ascencio"
+  />
 
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=380&height=28&lines=Cloud+Security+%26+Cybersecurity+Engineer;Zero+Trust+%7C+IAM+%7C+DevSecOps;Tech+Lead+%40+Wuju" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=800&height=35&lines=Cloud+Security+%26+Cybersecurity+Engineer;Zero+Trust+%7C+IAM+%7C+DevSecOps;Tech+Lead+%40+Wuju" alt="Typing SVG" />
-  </picture>
+  <br>
 
-</div>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=800&height=35&lines=Software+Development;Cybersecurity;Applied+Artificial+Intelligence;Co-founder+%26+CEO+at+WUJU"
+    alt="Software Development, Cybersecurity and Applied AI"
+  />
 
-<!-- SOCIAL -->
-<div align="center">
+  <br><br>
 
-  <a href="https://oliver.wuju.dev">
-    <img src="https://img.shields.io/badge/oliver.wuju.dev-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMyAxMmE5IDkgMCAxIDAgMTggMGE5IDkgMCAwIDAtMTggMG0uNi0zaDE2LjhNMy42IDE1aDE2LjgiLz48cGF0aCBkPSJNMTEuNSAzYTE3IDE3IDAgMCAwIDAgMThtMS0xOGExNyAxNyAwIDAgMSAwIDE4Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
+  <a href="https://wuju.dev">
+    <img src="https://img.shields.io/badge/WUJU-010C1D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WUJU website" />
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/oliver-ascencio">
-    <img src="https://img.shields.io/badge/oliver--ascencio-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNOCAxMXY1bTAtOHYuMDFNMTIgMTZ2LTVtNCA1di0zYTIgMiAwIDEgMC00IDAiLz48cGF0aCBkPSJNMyA3YTQgNCAwIDAgMSA0LTRoMTBhNCA0IDAgMCAxIDQgNHYxMGE0IDQgMCAwIDEtNCA0SDdhNCA0IDAgMCAxLTQtNHoiLz48L2c%2BPC9zdmc%2B" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:oliver.a.ascencio@gmail.com">
-    <img src="https://img.shields.io/badge/oliver.a.ascencio-EA4335?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMyA3YTIgMiAwIDAgMSAyLTJoMTRhMiAyIDAgMCAxIDIgMnYxMGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMnoiLz48cGF0aCBkPSJtMyA3bDkgNmw5LTYiLz48L2c%2BPC9zdmc%2B" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
 </div>
@@ -39,40 +38,48 @@
 
 ---
 
-## <img src="https://api.iconify.design/tabler:user-circle.svg?color=%2300B4D8" width="28" />&nbsp; About Me
+## 👤 About Me
+
+I am a **Software Development Engineering student at UNICAES**, with
+technical training in cybersecurity.
+
+As **Co-founder and CEO of WUJU**, I lead the organization and participate
+in technical, operational and strategic activities.
+
+My experience includes software development, databases, access control
+and the integration of AI capabilities. I am interested in cybersecurity,
+applied artificial intelligence and technology risk.
+
+- 📍 Santa Ana, El Salvador
+- 🎓 Cybersecurity program graduate
+- 💼 Co-founder & CEO at WUJU
+- 🌐 Spanish native · English B1
+
+---
+
+## 🧭 Areas of Focus
 
 <table>
   <tr>
-    <td width="55%">
+    <td width="33%" valign="top">
 
-&nbsp; <img src="https://api.iconify.design/tabler:shield-check.svg?color=%2300B4D8" width="18" /> **Cloud Security & Cybersecurity Engineer**
+**💻 Software Development**
 
-&nbsp; <img src="https://api.iconify.design/tabler:building.svg?color=%2300B4D8" width="18" /> Co-founder & Tech Lead @ [**Wuju**](https://oliver.wuju.dev)
-
-&nbsp; <img src="https://api.iconify.design/tabler:school.svg?color=%2300B4D8" width="18" /> BSc Software Engineering (UNICAES) — in progress
-
-&nbsp; <img src="https://api.iconify.design/tabler:school.svg?color=%2300B4D8" width="18" /> TSU Cybersecurity (ESIT/MINED — backed by INFOTEC MX)
-
-&nbsp; <img src="https://api.iconify.design/tabler:world.svg?color=%2300B4D8" width="18" /> Open to remote roles worldwide
-
-&nbsp; <img src="https://api.iconify.design/tabler:language.svg?color=%2300B4D8" width="18" /> Spanish (native) · English (B1+ → B2)
+Backend applications, APIs and databases.
 
   </td>
-    <td width="45%">
+    <td width="33%" valign="top">
 
-&nbsp; **What I focus on:**
+**🛡️ Cybersecurity**
 
-&nbsp; <img src="https://cdn.simpleicons.org/letsencrypt/white" width="14" /> `Zero Trust & IAM`
+Application security, access control and technology risk.
 
-&nbsp; <img src="https://cdn.simpleicons.org/owasp/white" width="14" /> `AppSec & DevSecOps`
+  </td>
+    <td width="33%" valign="top">
 
-&nbsp; <img src="https://cdn.simpleicons.org/icloud/white" width="14" /> `Cloud Hardening`
+**🤖 Applied AI**
 
-&nbsp; <img src="https://cdn.simpleicons.org/owasp/white" width="14" /> `OWASP Top 10`
-
-&nbsp; <img src="https://cdn.simpleicons.org/target/white" width="14" /> `Threat Modeling`
-
-&nbsp; <img src="https://cdn.simpleicons.org/githubactions/white" width="14" /> `Secure CI/CD`
+Language model integration and data analysis.
 
   </td>
   </tr>
@@ -80,115 +87,142 @@
 
 ---
 
-## <img src="https://api.iconify.design/tabler:tools.svg?color=%2300B4D8" width="28" />&nbsp; Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
-<h4><img src="https://cdn.simpleicons.org/icloud/00B4D8" width="18" /> Cloud & Infra</h4>
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=docker,linux,githubactions,bash&theme=dark" />
+### Languages
+
+<img
+  src="https://skillicons.dev/icons?i=python,js,ts,java,cs&theme=dark"
+  alt="Python, JavaScript, TypeScript, Java and C sharp"
+/>
+
+### Development
+
+<img
+  src="https://skillicons.dev/icons?i=nodejs,react,nextjs,fastapi&theme=dark"
+  alt="Node.js, React, Next.js and FastAPI"
+/>
+
+### Data & Tools
+
+<img
+  src="https://skillicons.dev/icons?i=postgres,git,docker,linux&theme=dark"
+  alt="PostgreSQL, Git, Docker and Linux"
+/>
 
 <br><br>
 
-<h4><img src="https://cdn.simpleicons.org/postgresql/00B4D8" width="18" /> Data & Storage</h4>
+`SQL` · `REST APIs` · `Access Control`
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase&theme=dark" />
-
-<br><br>
-
-<h4><img src="https://cdn.simpleicons.org/javascript/00B4D8" width="18" /> Dev & Scripting</h4>
-
-<img src="https://skillicons.dev/icons?i=nodejs,java,cs,react&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=js,git&theme=dark" />
 </div>
 
 ---
 
-## <img src="https://api.iconify.design/tabler:chart-bar.svg?color=%2300B4D8" width="28" />&nbsp; GitHub Stats
+## 🎓 Education
+
+**Software Development Engineering**  
+Universidad Católica de El Salvador (UNICAES)  
+*In progress*
+
+**Higher University Technician in Cybersecurity**  
+ESIT  
+*Graduate*
+
+---
+
+## 📚 Professional Development
+
+**RSM US–El Salvador Trainee Program 2027**  
+Selected for the **Cyber Strategy and Compliance** path.
+
+**Sky Mapping Innovators**  
+U.S. Embassy in El Salvador and UNICAES · December 2026
+
+**Full Stack Junior Bootcamp**  
+KODIGO
+
+**Artificial Intelligence Bootcamp**  
+November 2024 · 40 hours
+
+---
+
+## 🏆 Recognition
+
+- **StartupSTEM 2026** — Team finalist.
+- **InspiraSTEM 2026** — Scientific poster presentation.
+- **TechLive 2024** — Third place in the National Robotics Championship.
+
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-  ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8)
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8"
+    alt="Oliver's GitHub statistics"
+  />
 
-  ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8)
+  <br>
 
-  ![Streak Stats](https://streak-stats.demolab.com/?user=javacachava&theme=tokyonight&hide_border=true&background=0d1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8)
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8"
+    alt="Most used languages on GitHub"
+  />
+
+  <br>
+
+  <img
+    src="https://streak-stats.demolab.com/?user=javacachava&theme=tokyonight&hide_border=true&background=0d1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8"
+    alt="GitHub contribution streak"
+  />
 
 </div>
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/javacachava/javacachava/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/javacachava/javacachava/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/javacachava/javacachava/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <sub>Software Development · Cybersecurity · Applied AI</sub>
 </div>
 
----
-
-## <img src="https://api.iconify.design/tabler:school.svg?color=%2300B4D8" width="28" />&nbsp; Courses & Training
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/CompTIA_Security_Fundamentals-00B4D8?style=for-the-badge&logo=comptia&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/AWS_Cloud_Fundamentals-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJNNi42NTcgMThDNC4wODUgMTggMiAxNS45OTMgMiAxMy41MTdzMi4wODUtNC40ODIgNC42NTctNC40ODJjLjM5My0xLjc2MiAxLjc5NC0zLjIgMy42NzUtMy43NzNjMS44OC0uNTcyIDMuOTU2LS4xOTMgNS40NDQgMWMxLjQ4OCAxLjE5IDIuMTYyIDMuMDA3IDEuNzcgNC43NjloLjk5YzEuOTEzIDAgMy40NjQgMS41NiAzLjQ2NCAzLjQ4NnMtMS41NTEgMy40ODctMy40NjUgMy40ODdINi42NTciLz48L3N2Zz4%3D" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/ITIL_4_Governance_Framework-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMTIgMTVhMyAzIDAgMSAwIDYgMGEzIDMgMCAxIDAtNiAwIi8%2BPHBhdGggZD0iTTEzIDE3LjVWMjJsMi0xLjVsMiAxLjV2LTQuNSIvPjxwYXRoIGQ9Ik0xMCAxOUg1YTIgMiAwIDAgMS0yLTJWN2MwLTEuMS45LTIgMi0yaDE0YTIgMiAwIDAgMSAyIDJ2MTBhMiAyIDAgMCAxLTEgMS43M002IDloMTJNNiAxMmgzbS0zIDNoMiIvPjwvZz48L3N2Zz4%3D" />
-
-  <br>
-
-  <img src="https://img.shields.io/badge/Kali_Linux_Ethical_Hacking-00B4D8?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/AWS_Data_Lakes-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJNNi42NTcgMThDNC4wODUgMTggMiAxNS45OTMgMiAxMy41MTdzMi4wODUtNC40ODIgNC42NTctNC40ODJjLjM5My0xLjc2MiAxLjc5NC0zLjIgMy42NzUtMy43NzNjMS44OC0uNTcyIDMuOTU2LS4xOTMgNS40NDQgMWMxLjQ4OCAxLjE5IDIuMTYyIDMuMDA3IDEuNzcgNC43NjloLjk5YzEuOTEzIDAgMy40NjQgMS41NiAzLjQ2NCAzLjQ4NnMtMS41NTEgMy40ODctMy40NjUgMy40ODdINi42NTciLz48L3N2Zz4%3D" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Kodigo_Full_Stack_Bootcamp-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJtNyA4bC00IDRsNCA0bTEwLThsNCA0bC00IDRNMTQgNGwtNCAxNiIvPjwvc3ZnPg%3D%3D" />
-
-</div>
-
----
-
-<div align="center">
-  <sub>Open to remote opportunities in <b>Cybersecurity · Cloud Security · SOC · DevSecOps</b></sub>
-</div>
+<br>
 
 </details>
 
 <details name="lang">
-<summary><kbd>🇪🇸&nbsp; Español</kbd></summary>
+<summary><kbd>🇸🇻&nbsp; Español</kbd></summary>
 
 <br>
 
-<!-- HEADER -->
+<!-- ENCABEZADO -->
 <div align="center">
 
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=380&height=40&lines=%C2%A1Hola%21+Soy+Oliver+Ascencio" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=%C2%A1Hola%21+Soy+Oliver+Ascencio" alt="Typing SVG" />
-  </picture>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=%C2%A1Hola%21+Soy+Oliver+Ascencio"
+    alt="¡Hola! Soy Oliver Ascencio"
+  />
 
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=380&height=28&lines=Ingeniero+en+Ciberseguridad+y+Nube;Zero+Trust+%7C+IAM+%7C+DevSecOps;L%C3%ADder+T%C3%A9cnico+%40+Wuju" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=800&height=35&lines=Ingeniero+en+Ciberseguridad+y+Nube;Zero+Trust+%7C+IAM+%7C+DevSecOps;L%C3%ADder+T%C3%A9cnico+%40+Wuju" alt="Typing SVG" />
-  </picture>
+  <br>
 
-</div>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=800&height=35&lines=Desarrollo+de+Software;Ciberseguridad;Inteligencia+Artificial+Aplicada;Cofundador+y+CEO+de+WUJU"
+    alt="Desarrollo de software, ciberseguridad e inteligencia artificial aplicada"
+  />
 
-<!-- REDES -->
-<div align="center">
+  <br><br>
 
-  <a href="https://oliver.wuju.dev">
-    <img src="https://img.shields.io/badge/oliver.wuju.dev-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMyAxMmE5IDkgMCAxIDAgMTggMGE5IDkgMCAwIDAtMTggMG0uNi0zaDE2LjhNMy42IDE1aDE2LjgiLz48cGF0aCBkPSJNMTEuNSAzYTE3IDE3IDAgMCAwIDAgMThtMS0xOGExNyAxNyAwIDAgMSAwIDE4Ii8%2BPC9nPjwvc3ZnPg%3D%3D" />
+  <a href="https://wuju.dev">
+    <img src="https://img.shields.io/badge/WUJU-010C1D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web de WUJU" />
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/oliver-ascencio">
-    <img src="https://img.shields.io/badge/oliver--ascencio-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNOCAxMXY1bTAtOHYuMDFNMTIgMTZ2LTVtNCA1di0zYTIgMiAwIDEgMC00IDAiLz48cGF0aCBkPSJNMyA3YTQgNCAwIDAgMSA0LTRoMTBhNCA0IDAgMCAxIDQgNHYxMGE0IDQgMCAwIDEtNCA0SDdhNCA0IDAgMCAxLTQtNHoiLz48L2c%2BPC9zdmc%2B" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:oliver.a.ascencio@gmail.com">
-    <img src="https://img.shields.io/badge/oliver.a.ascencio-EA4335?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMyA3YTIgMiAwIDAgMSAyLTJoMTRhMiAyIDAgMCAxIDIgMnYxMGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMnoiLz48cGF0aCBkPSJtMyA3bDkgNmw5LTYiLz48L2c%2BPC9zdmc%2B" />
+    <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" />
   </a>
 
 </div>
@@ -197,40 +231,49 @@
 
 ---
 
-## <img src="https://api.iconify.design/tabler:user-circle.svg?color=%2300B4D8" width="28" />&nbsp; Sobre Mí
+## 👤 Sobre Mí
+
+Soy estudiante de **Ingeniería en Desarrollo de Software en UNICAES**
+y egresado del **Técnico Superior Universitario en Ciberseguridad**.
+
+Como **cofundador y CEO de WUJU**, lidero la organización y participo
+en actividades técnicas, operativas y estratégicas.
+
+Mi experiencia incluye desarrollo de software, bases de datos, control
+de acceso e integración de capacidades de IA. Me interesan la
+ciberseguridad, la inteligencia artificial aplicada y los riesgos
+tecnológicos.
+
+- 📍 Santa Ana, El Salvador
+- 🎓 Egresado de Ciberseguridad
+- 💼 Cofundador y CEO de WUJU
+- 🌐 Español nativo · Inglés B1
+
+---
+
+## 🧭 Áreas de Enfoque
 
 <table>
   <tr>
-    <td width="55%">
+    <td width="33%" valign="top">
 
-&nbsp; <img src="https://api.iconify.design/tabler:shield-check.svg?color=%2300B4D8" width="18" /> **Cloud Security & Cybersecurity Engineer**
+**💻 Desarrollo de Software**
 
-&nbsp; <img src="https://api.iconify.design/tabler:building.svg?color=%2300B4D8" width="18" /> Cofundador & Líder Técnico @ [**Wuju**](https://oliver.wuju.dev)
-
-&nbsp; <img src="https://api.iconify.design/tabler:school.svg?color=%2300B4D8" width="18" /> Ingeniería en Desarrollo de Software (UNICAES) — en curso
-
-&nbsp; <img src="https://api.iconify.design/tabler:school.svg?color=%2300B4D8" width="18" /> TSU en Ciberseguridad (ESIT/MINED — avalado por INFOTEC MX)
-
-&nbsp; <img src="https://api.iconify.design/tabler:world.svg?color=%2300B4D8" width="18" /> Abierto a roles remotos a nivel mundial
-
-&nbsp; <img src="https://api.iconify.design/tabler:language.svg?color=%2300B4D8" width="18" /> Español (nativo) · Inglés (B1+ → B2)
+Aplicaciones backend, APIs y bases de datos.
 
   </td>
-    <td width="45%">
+    <td width="33%" valign="top">
 
-&nbsp; **En lo que me enfoco:**
+**🛡️ Ciberseguridad**
 
-&nbsp; <img src="https://cdn.simpleicons.org/letsencrypt/white" width="14" /> `Zero Trust & IAM`
+Seguridad de aplicaciones, control de acceso y riesgos tecnológicos.
 
-&nbsp; <img src="https://cdn.simpleicons.org/owasp/white" width="14" /> `AppSec & DevSecOps`
+  </td>
+    <td width="33%" valign="top">
 
-&nbsp; <img src="https://cdn.simpleicons.org/icloud/white" width="14" /> `Cloud Hardening`
+**🤖 IA Aplicada**
 
-&nbsp; <img src="https://cdn.simpleicons.org/owasp/white" width="14" /> `OWASP Top 10`
-
-&nbsp; <img src="https://cdn.simpleicons.org/target/white" width="14" /> `Modelado de Amenazas`
-
-&nbsp; <img src="https://cdn.simpleicons.org/githubactions/white" width="14" /> `CI/CD Seguro`
+Integración de modelos de lenguaje y análisis de datos.
 
   </td>
   </tr>
@@ -238,78 +281,106 @@
 
 ---
 
-## <img src="https://api.iconify.design/tabler:tools.svg?color=%2300B4D8" width="28" />&nbsp; Stack Tecnológico
+## 🛠️ Stack Tecnológico
 
 <div align="center">
-<h4><img src="https://cdn.simpleicons.org/icloud/00B4D8" width="18" /> Cloud & Infra</h4>
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=docker,linux,githubactions,bash&theme=dark" />
+### Lenguajes
+
+<img
+  src="https://skillicons.dev/icons?i=python,js,ts,java,cs&theme=dark"
+  alt="Python, JavaScript, TypeScript, Java y C sharp"
+/>
+
+### Desarrollo
+
+<img
+  src="https://skillicons.dev/icons?i=nodejs,react,nextjs,fastapi&theme=dark"
+  alt="Node.js, React, Next.js y FastAPI"
+/>
+
+### Datos y Herramientas
+
+<img
+  src="https://skillicons.dev/icons?i=postgres,git,docker,linux&theme=dark"
+  alt="PostgreSQL, Git, Docker y Linux"
+/>
 
 <br><br>
 
-<h4><img src="https://cdn.simpleicons.org/postgresql/00B4D8" width="18" /> Datos & Almacenamiento</h4>
+`SQL` · `APIs REST` · `Control de acceso`
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase&theme=dark" />
-
-<br><br>
-
-<h4><img src="https://cdn.simpleicons.org/javascript/00B4D8" width="18" /> Desarrollo & Scripting</h4>
-
-<img src="https://skillicons.dev/icons?i=nodejs,java,cs,react&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=js,git&theme=dark" />
 </div>
 
 ---
 
-## <img src="https://api.iconify.design/tabler:chart-bar.svg?color=%2300B4D8" width="28" />&nbsp; Estadísticas de GitHub
+## 🎓 Formación
+
+**Ingeniería en Desarrollo de Software**  
+Universidad Católica de El Salvador (UNICAES)  
+*En curso*
+
+**Técnico Superior Universitario en Ciberseguridad**  
+ESIT  
+*Egresado*
+
+---
+
+## 📚 Desarrollo Profesional
+
+**RSM US–El Salvador Trainee Program 2027**  
+Seleccionado para la ruta **Cyber Strategy and Compliance**.
+
+**Sky Mapping Innovators**  
+Embajada de Estados Unidos en El Salvador y UNICAES · Diciembre de 2026
+
+**Full Stack Junior Bootcamp**  
+KODIGO
+
+**Bootcamp de Inteligencia Artificial**  
+Noviembre de 2024 · 40 horas
+
+---
+
+## 🏆 Reconocimientos
+
+- **StartupSTEM 2026** — Finalista como integrante de equipo.
+- **InspiraSTEM 2026** — Presentación de póster científico.
+- **TechLive 2024** — Tercer lugar en el Campeonato Nacional de Robótica.
+
+---
+
+## 📊 Actividad en GitHub
 
 <div align="center">
 
-  ![Estadísticas de GitHub](https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8&locale=es)
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8&locale=es"
+    alt="Estadísticas de GitHub de Oliver"
+  />
 
-  ![Lenguajes más usados](https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8&locale=es)
+  <br>
 
-  ![Racha de contribuciones](https://streak-stats.demolab.com/?user=javacachava&theme=tokyonight&hide_border=true&background=0d1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8&locale=es)
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8&locale=es"
+    alt="Lenguajes más utilizados en GitHub"
+  />
+
+  <br>
+
+  <img
+    src="https://streak-stats.demolab.com/?user=javacachava&theme=tokyonight&hide_border=true&background=0d1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8&locale=es"
+    alt="Racha de contribuciones de GitHub"
+  />
 
 </div>
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/javacachava/javacachava/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/javacachava/javacachava/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/javacachava/javacachava/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <sub>Desarrollo de Software · Ciberseguridad · IA Aplicada</sub>
 </div>
 
----
-
-## <img src="https://api.iconify.design/tabler:school.svg?color=%2300B4D8" width="28" />&nbsp; Cursos & Formación
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/CompTIA_Security_Fundamentals-00B4D8?style=for-the-badge&logo=comptia&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/AWS_Cloud_Fundamentals-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJNNi42NTcgMThDNC4wODUgMTggMiAxNS45OTMgMiAxMy41MTdzMi4wODUtNC40ODIgNC42NTctNC40ODJjLjM5My0xLjc2MiAxLjc5NC0zLjIgMy42NzUtMy43NzNjMS44OC0uNTcyIDMuOTU2LS4xOTMgNS40NDQgMWMxLjQ4OCAxLjE5IDIuMTYyIDMuMDA3IDEuNzcgNC43NjloLjk5YzEuOTEzIDAgMy40NjQgMS41NiAzLjQ2NCAzLjQ4NnMtMS41NTEgMy40ODctMy40NjUgMy40ODdINi42NTciLz48L3N2Zz4%3D" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/ITIL_4_Governance_Framework-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMTIgMTVhMyAzIDAgMSAwIDYgMGEzIDMgMCAxIDAtNiAwIi8%2BPHBhdGggZD0iTTEzIDE3LjVWMjJsMi0xLjVsMiAxLjV2LTQuNSIvPjxwYXRoIGQ9Ik0xMCAxOUg1YTIgMiAwIDAgMS0yLTJWN2MwLTEuMS45LTIgMi0yaDE0YTIgMiAwIDAgMSAyIDJ2MTBhMiAyIDAgMCAxLTEgMS43M002IDloMTJNNiAxMmgzbS0zIDNoMiIvPjwvZz48L3N2Zz4%3D" />
-
-  <br>
-
-  <img src="https://img.shields.io/badge/Kali_Linux_Ethical_Hacking-00B4D8?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/AWS_Data_Lakes-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJNNi42NTcgMThDNC4wODUgMTggMiAxNS45OTMgMiAxMy41MTdzMi4wODUtNC40ODIgNC42NTctNC40ODJjLjM5My0xLjc2MiAxLjc5NC0zLjIgMy42NzUtMy43NzNjMS44OC0uNTcyIDMuOTU2LS4xOTMgNS40NDQgMWMxLjQ4OCAxLjE5IDIuMTYyIDMuMDA3IDEuNzcgNC43NjloLjk5YzEuOTEzIDAgMy40NjQgMS41NiAzLjQ2NCAzLjQ4NnMtMS41NTEgMy40ODctMy40NjUgMy40ODdINi42NTciLz48L3N2Zz4%3D" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Kodigo_Full_Stack_Bootcamp-00B4D8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIiBkPSJtNyA4bC00IDRsNCA0bTEwLThsNCA0bC00IDRNMTQgNGwtNCAxNiIvPjwvc3ZnPg%3D%3D" />
-
-</div>
-
----
-
-<div align="center">
-  <sub>Abierto a oportunidades remotas en <b>Ciberseguridad · Cloud Security · SOC · DevSecOps</b></sub>
-</div>
+<br>
 
 </details>
