@@ -1,326 +1,121 @@
-<details name="lang" open>
-<summary><kbd>🇺🇸&nbsp; English</kbd></summary>
+# Oliver Ascencio
 
-<br>
-
-<div align="center">
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=Hey%21+I%27m+Oliver+Ascencio"
-  alt="Hey! I'm Oliver Ascencio"
-/>
-
-<br>
-
-**Software Development · Cybersecurity · Applied AI**
-
-Co-founder & CEO at [WUJU](https://wuju.dev)  
-📍 Santa Ana, El Salvador
-
-<br>
-
-<a href="https://oliverascencio.com">
-  <img src="https://img.shields.io/badge/Portfolio-OliverAscencio.com-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Oliver Ascencio portfolio" />
-</a>
-<a href="https://wuju.dev">
-  <img src="https://img.shields.io/badge/WUJU-010C1D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WUJU website" />
-</a>
-<a href="https://linkedin.com/in/oliver-ascencio">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:oliver.a.ascencio@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
-
-<br>
+[Español](#español) · [English](#english)
 
 ---
 
-## 👤 About Me
+## Español
 
-I am a **Software Development Engineering student at UNICAES**, with
-technical training in cybersecurity.
+Cofundador y CEO de WUJU. Desarrollador de software y técnico en ciberseguridad en El Salvador.
 
-As **Co-founder and CEO of WUJU**, I lead the organization and participate
-in technical, operational and strategic activities.
+Software seguro y automatización de procesos con inteligencia artificial para empresas.
 
-My experience includes software development, databases, access control
-and the integration of AI capabilities. I am interested in cybersecurity,
-applied artificial intelligence and technology risk.
+- Sitio web: [oliverascencio.com](https://oliverascencio.com)
+- Contacto: [oliverascencio.com/contact](https://oliverascencio.com/contact/)
+- LinkedIn: [oliver-ascencio](https://www.linkedin.com/in/oliver-ascencio/)
+- WUJU: [wuju.dev](https://wuju.dev)
 
-## 🧭 Areas of Focus
+### Áreas de trabajo
 
-💻 **Software Development**  
-Backend applications, APIs and databases.
+- **Desarrollo de software.** Aplicaciones backend, APIs y bases de datos.
+- **Ciberseguridad.** Seguridad de aplicaciones, control de acceso y riesgos tecnológicos.
+- **Inteligencia artificial aplicada.** Integración de modelos de lenguaje y análisis de datos.
 
-🛡️ **Cybersecurity**  
-Application security, access control and technology risk.
+### Trayectoria reciente
 
-🤖 **Applied AI**  
-Language model integration and data analysis.
+- **Cofundador y CEO de WUJU** (desde enero de 2026). Dirección de la empresa y de sus iniciativas.
+- **Finalista de StartupSTEM con CuencaOS** (2026). Uno de cinco equipos entre 37 postulaciones.
+- **Sistema de pedidos y caja para un restaurante** (noviembre de 2025 a marzo de 2026). Servicio social de la ESIT: levantamiento de requerimientos y desarrollo de un punto de venta con React y Node.js, con pedidos sincronizados entre recepción y cocina, control de caja y accesos por rol.
 
-## 🛠️ Tech Stack
+### Proyectos
 
-<div align="center">
+Prototipos públicos con demostración en línea. Cada repositorio indica qué está implementado, qué está simulado y qué está diseñado para producción. El código se publica bajo licencia MIT; los materiales de terceros conservan la suya. La lista completa está en [oliverascencio.com/work](https://oliverascencio.com/work/).
 
-### Languages
+Destacados:
 
-<img
-  src="https://skillicons.dev/icons?i=python,js,ts,java,cs&theme=dark"
-  alt="Python, JavaScript, TypeScript, Java and C sharp"
-/>
+- [deal-meadow](https://github.com/javacachava/deal-meadow): CRM de ventas con espacios por organización, roles, cotizaciones con PDF, automatizaciones y reportes. La [demostración en línea](https://oliverascencio.com/demos/deal-meadow/) emula el back end en el navegador; la aplicación conectada (Next.js, NestJS, Prisma, PostgreSQL y OIDC con Keycloak) se ejecuta en local.
+- [copper-threshold](https://github.com/javacachava/copper-threshold): prototipo de estudio de identidad y acceso con directorio, roles, actividad y recorrido de acceso, y el diseño de integración con Keycloak y Spring Boot. [Demostración](https://oliverascencio.com/demos/copper-threshold/).
+- [code-containment-lab](https://github.com/javacachava/code-containment-lab): prototipo de laboratorio de análisis estático defensivo con informes precalculados de ejemplos inofensivos, y el diseño de un worker aislado, reglas YARA y una API de solo lectura. [Demostración](https://oliverascencio.com/demos/code-containment-lab/).
+- [stack-foundry-lab](https://github.com/javacachava/stack-foundry-lab): prototipo de tablero de observabilidad con datos sintéticos, y el diseño de un entorno reproducible con Docker Compose, Prometheus, Grafana y OpenTelemetry. [Demostración](https://oliverascencio.com/demos/stack-foundry-lab/).
+- [second-gesture](https://github.com/javacachava/second-gesture): prototipo de estudio de avatar que sigue el rostro y los brazos con la cámara, con inferencia local en el navegador, sin servidor y sin enviar imágenes. [Demostración](https://oliverascencio.com/demos/second-gesture/).
+- [counterfield](https://github.com/javacachava/counterfield): prototipo de punto de venta para comercio minorista con caja, pedidos, inventario y reportes. [Demostración](https://oliverascencio.com/demos/counterfield/).
 
-<br>
+Otros prototipos:
 
-Python · JavaScript · TypeScript · Java · C#
+- [shelf-current](https://github.com/javacachava/shelf-current): tienda de objetos para el hogar con catálogo, bolsa, pedido de prueba y panel de gestión.
+- [rsvp-in-ink](https://github.com/javacachava/rsvp-in-ink): invitaciones digitales y organización de eventos, con editor visual, respuestas y pases con QR.
+- [echo-in-hand](https://github.com/javacachava/echo-in-hand): asistente de documentos y tareas, en español e inglés.
+- [flow-by-habit](https://github.com/javacachava/flow-by-habit): editor visual de flujos de trabajo con validación y vista previa.
+- [frame-orchard](https://github.com/javacachava/frame-orchard): sitio web de un estudio creativo conceptual, con galería y escena 3D opcional.
+- [pixel-oliver](https://github.com/javacachava/pixel-oliver): videojuego de plataformas en Canvas 2D, sin servidor ni motor de juegos externo.
 
-### Development
+### Tecnologías
 
-<img
-  src="https://skillicons.dev/icons?i=nodejs,react,nextjs,fastapi&theme=dark"
-  alt="Node.js, React, Next.js and FastAPI"
-/>
+- Lenguajes: Python, JavaScript, TypeScript, Java y C#.
+- Desarrollo: Node.js, React, Next.js y FastAPI.
+- Datos y herramientas: SQL, PostgreSQL, Git, Docker y Linux.
 
-<br>
+### Formación e idiomas
 
-Node.js · React · Next.js · FastAPI
-
-### Data & Tools
-
-<img
-  src="https://skillicons.dev/icons?i=postgres,git,docker,linux&theme=dark"
-  alt="PostgreSQL, Git, Docker and Linux"
-/>
-
-<br>
-
-SQL · PostgreSQL · Git · Docker · Linux
-
-</div>
-
-## 🎓 Education
-
-**Software Development Engineering**  
-Universidad Católica de El Salvador (UNICAES) · In progress
-
-**Higher University Technician in Cybersecurity**  
-ESIT · Graduate
-
-## 📚 Professional Development
-
-**RSM US–El Salvador Trainee Program 2027**  
-Selected for the Cyber Strategy and Compliance path.
-
-**Sky Mapping Innovators**  
-U.S. Embassy in El Salvador and UNICAES · December 2026
-
-**Full Stack Junior Bootcamp**  
-KODIGO
-
-**Artificial Intelligence Bootcamp**  
-November 2024 · 40 hours
-
-## 🏆 Recognition
-
-- **StartupSTEM 2026** — Team finalist.
-- **InspiraSTEM 2026** — Scientific poster presentation.
-- **TechLive 2024** — Third place in the National Robotics Championship.
-
-## 🌐 Languages
-
-Spanish — Native  
-English — B1
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img
-  src="https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8"
-  alt="Oliver's GitHub statistics"
-/>
-
-<br>
-
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8"
-  alt="Most used languages on GitHub"
-/>
-
-</div>
-
-<br>
-
-<div align="center">
-  <sub>Software Development · Cybersecurity · Applied AI</sub>
-</div>
-
-<br>
-
-</details>
-
-<details name="lang">
-<summary><kbd>🇸🇻&nbsp; Español</kbd></summary>
-
-<br>
-
-<div align="center">
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=%C2%A1Hola%21+Soy+Oliver+Ascencio"
-  alt="¡Hola! Soy Oliver Ascencio"
-/>
-
-<br>
-
-**Desarrollo de Software · Ciberseguridad · IA Aplicada**
-
-Cofundador y CEO de [WUJU](https://wuju.dev)  
-📍 Santa Ana, El Salvador
-
-<br>
-
-<a href="https://oliverascencio.com">
-  <img src="https://img.shields.io/badge/Portafolio-OliverAscencio.com-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio de Oliver Ascencio" />
-</a>
-<a href="https://wuju.dev">
-  <img src="https://img.shields.io/badge/WUJU-010C1D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web de WUJU" />
-</a>
-<a href="https://linkedin.com/in/oliver-ascencio">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:oliver.a.ascencio@gmail.com">
-  <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" />
-</a>
-
-</div>
-
-<br>
+- Ingeniería en Desarrollo de Software, Universidad Católica de El Salvador (UNICAES): en curso.
+- Técnico Superior Universitario en Ciberseguridad, ESIT: egresado.
+- Español nativo; inglés B1 (EF SET, octubre de 2026).
 
 ---
 
-## 👤 Sobre Mí
+## English
 
-Soy estudiante de **Ingeniería en Desarrollo de Software en UNICAES**
-y egresado del **Técnico Superior Universitario en Ciberseguridad**.
+Co-founder and CEO of WUJU. Software developer and cybersecurity technician in El Salvador.
 
-Como **cofundador y CEO de WUJU**, lidero la organización y participo
-en actividades técnicas, operativas y estratégicas.
+Secure software and business process automation with artificial intelligence.
 
-Mi experiencia incluye desarrollo de software, bases de datos, control
-de acceso e integración de capacidades de IA. Me interesan la
-ciberseguridad, la inteligencia artificial aplicada y los riesgos
-tecnológicos.
+- Website: [oliverascencio.com](https://oliverascencio.com/en/)
+- Contact: [oliverascencio.com/en/contact](https://oliverascencio.com/en/contact/)
+- LinkedIn: [oliver-ascencio](https://www.linkedin.com/in/oliver-ascencio/)
+- WUJU: [wuju.dev](https://wuju.dev)
 
-## 🧭 Áreas de Enfoque
+### Areas of work
 
-💻 **Desarrollo de Software**  
-Aplicaciones backend, APIs y bases de datos.
+- **Software development.** Backend applications, APIs and databases.
+- **Cybersecurity.** Application security, access control and technology risk.
+- **Applied artificial intelligence.** Language model integration and data analysis.
 
-🛡️ **Ciberseguridad**  
-Seguridad de aplicaciones, control de acceso y riesgos tecnológicos.
+### Recent experience
 
-🤖 **IA Aplicada**  
-Integración de modelos de lenguaje y análisis de datos.
+- **Co-founder and CEO of WUJU** (since January 2026). Management of the company and its initiatives.
+- **StartupSTEM finalist with CuencaOS** (2026). One of five teams out of 37 applications.
+- **Ordering and cash register system for a restaurant** (November 2025 to March 2026). ESIT social service: requirements gathering and development of a point of sale with React and Node.js, with orders synchronized between the front desk and the kitchen, cash control and role-based access.
 
-## 🛠️ Stack Tecnológico
+### Projects
 
-<div align="center">
+Public prototypes with an online demo. Each repository states what is implemented, what is simulated and what is designed for production. The code is published under the MIT license; third-party materials keep their own. The full list is at [oliverascencio.com/en/work](https://oliverascencio.com/en/work/).
 
-### Lenguajes
+Featured:
 
-<img
-  src="https://skillicons.dev/icons?i=python,js,ts,java,cs&theme=dark"
-  alt="Python, JavaScript, TypeScript, Java y C sharp"
-/>
+- [deal-meadow](https://github.com/javacachava/deal-meadow): sales CRM with organization workspaces, roles, quotes with PDF, automations and reports. The [online demo](https://oliverascencio.com/demos/deal-meadow/) emulates the back end in the browser; the connected application (Next.js, NestJS, Prisma, PostgreSQL and OIDC with Keycloak) runs locally.
+- [copper-threshold](https://github.com/javacachava/copper-threshold): identity and access studio prototype with directory, roles, activity and access journey, plus the integration design with Keycloak and Spring Boot. [Demo](https://oliverascencio.com/demos/copper-threshold/).
+- [code-containment-lab](https://github.com/javacachava/code-containment-lab): defensive static analysis lab prototype with precomputed reports on harmless samples, plus the design of an isolated worker, YARA rules and a read-only API. [Demo](https://oliverascencio.com/demos/code-containment-lab/).
+- [stack-foundry-lab](https://github.com/javacachava/stack-foundry-lab): observability dashboard prototype with synthetic data, plus the design of a reproducible environment with Docker Compose, Prometheus, Grafana and OpenTelemetry. [Demo](https://oliverascencio.com/demos/stack-foundry-lab/).
+- [second-gesture](https://github.com/javacachava/second-gesture): avatar studio prototype that follows the face and arms through the camera, with local inference in the browser, no server and no images sent. [Demo](https://oliverascencio.com/demos/second-gesture/).
+- [counterfield](https://github.com/javacachava/counterfield): point-of-sale prototype for retail with cash register, orders, inventory and reports. [Demo](https://oliverascencio.com/demos/counterfield/).
 
-<br>
+Other prototypes:
 
-Python · JavaScript · TypeScript · Java · C#
+- [shelf-current](https://github.com/javacachava/shelf-current): home goods store with catalog, bag, test order and management panel.
+- [rsvp-in-ink](https://github.com/javacachava/rsvp-in-ink): digital invitations and event organization, with visual editor, responses and QR passes.
+- [echo-in-hand](https://github.com/javacachava/echo-in-hand): document and task assistant, in Spanish and English.
+- [flow-by-habit](https://github.com/javacachava/flow-by-habit): visual workflow editor with validation and preview.
+- [frame-orchard](https://github.com/javacachava/frame-orchard): website of a conceptual creative studio, with gallery and optional 3D scene.
+- [pixel-oliver](https://github.com/javacachava/pixel-oliver): platform game on Canvas 2D, with no server and no external game engine.
 
-### Desarrollo
+### Technologies
 
-<img
-  src="https://skillicons.dev/icons?i=nodejs,react,nextjs,fastapi&theme=dark"
-  alt="Node.js, React, Next.js y FastAPI"
-/>
+- Languages: Python, JavaScript, TypeScript, Java and C#.
+- Development: Node.js, React, Next.js and FastAPI.
+- Data and tools: SQL, PostgreSQL, Git, Docker and Linux.
 
-<br>
+### Education and languages
 
-Node.js · React · Next.js · FastAPI
-
-### Datos y Herramientas
-
-<img
-  src="https://skillicons.dev/icons?i=postgres,git,docker,linux&theme=dark"
-  alt="PostgreSQL, Git, Docker y Linux"
-/>
-
-<br>
-
-SQL · PostgreSQL · Git · Docker · Linux
-
-</div>
-
-## 🎓 Formación
-
-**Ingeniería en Desarrollo de Software**  
-Universidad Católica de El Salvador (UNICAES) · En curso
-
-**Técnico Superior Universitario en Ciberseguridad**  
-ESIT · Egresado
-
-## 📚 Desarrollo Profesional
-
-**RSM US–El Salvador Trainee Program 2027**  
-Seleccionado para la ruta Cyber Strategy and Compliance.
-
-**Sky Mapping Innovators**  
-Embajada de Estados Unidos en El Salvador y UNICAES · Diciembre de 2026
-
-**Full Stack Junior Bootcamp**  
-KODIGO
-
-**Bootcamp de Inteligencia Artificial**  
-Noviembre de 2024 · 40 horas
-
-## 🏆 Reconocimientos
-
-- **StartupSTEM 2026** — Finalista como integrante de equipo.
-- **InspiraSTEM 2026** — Presentación de póster científico.
-- **TechLive 2024** — Tercer lugar en el Campeonato Nacional de Robótica.
-
-## 🌐 Idiomas
-
-Español — Nativo  
-Inglés — B1
-
-## 📊 Actividad en GitHub
-
-<div align="center">
-
-<img
-  src="https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8&locale=es"
-  alt="Estadísticas de GitHub de Oliver"
-/>
-
-<br>
-
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8&locale=es"
-  alt="Lenguajes más utilizados en GitHub"
-/>
-
-</div>
-
-<br>
-
-<div align="center">
-  <sub>Desarrollo de Software · Ciberseguridad · IA Aplicada</sub>
-</div>
-
-<br>
-
-</details>
+- Software Development Engineering, Universidad Católica de El Salvador (UNICAES): in progress.
+- Higher Technician in Cybersecurity, ESIT: egresado (coursework completed).
+- Spanish (native); English B1 (EF SET, October 2026).
