@@ -1,33 +1,49 @@
-# Oliver Ascencio
+<details name="lang" open>
+<summary><kbd>🇸🇻&nbsp; Español</kbd></summary>
 
-[Español](#español) · [English](#english)
+<br>
 
----
+<div align="center">
 
-## Español
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=Oliver+Ascencio;Desarrollador+de+software+y+técnico+en+ciberseguridad;Cofundador+y+CEO+de+WUJU" alt="Oliver Ascencio" />
 
-Cofundador y CEO de WUJU. Desarrollador de software y técnico en ciberseguridad en El Salvador.
+<br>
+
+**Desarrollo de software · Ciberseguridad · Inteligencia artificial aplicada**
+
+Cofundador y CEO de [WUJU](https://wuju.dev)  
+📍 El Salvador
+
+<br>
+
+<a href="https://oliverascencio.com"><img src="https://img.shields.io/badge/Portafolio-OliverAscencio.com-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio de Oliver Ascencio" /></a>
+<a href="https://wuju.dev"><img src="https://img.shields.io/badge/WUJU-010C1D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web de WUJU" /></a>
+<a href="https://www.linkedin.com/in/oliver-ascencio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:oliver.a.ascencio@gmail.com"><img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" /></a>
+
+</div>
+
+<br>
 
 Software seguro y automatización de procesos con inteligencia artificial para empresas.
 
-- Sitio web: [oliverascencio.com](https://oliverascencio.com)
 - Contacto: [oliverascencio.com/contact](https://oliverascencio.com/contact/)
-- LinkedIn: [oliver-ascencio](https://www.linkedin.com/in/oliver-ascencio/)
-- WUJU: [wuju.dev](https://wuju.dev)
 
-### Áreas de trabajo
+---
+
+### 🧭 Áreas de trabajo
 
 - **Desarrollo de software.** Aplicaciones backend, APIs y bases de datos.
 - **Ciberseguridad.** Seguridad de aplicaciones, control de acceso y riesgos tecnológicos.
 - **Inteligencia artificial aplicada.** Integración de modelos de lenguaje y análisis de datos.
 
-### Trayectoria reciente
+### 🚀 Trayectoria reciente
 
 - **Cofundador y CEO de WUJU** (desde enero de 2026). Dirección de la empresa y de sus iniciativas.
 - **Finalista de StartupSTEM con CuencaOS** (2026). Uno de cinco equipos entre 37 postulaciones.
 - **Sistema de pedidos y caja para un restaurante** (noviembre de 2025 a marzo de 2026). Servicio social de la ESIT: levantamiento de requerimientos y desarrollo de un punto de venta con React y Node.js, con pedidos sincronizados entre recepción y cocina, control de caja y accesos por rol.
 
-### Proyectos
+### 🧪 Proyectos
 
 Prototipos públicos con demostración en línea. Cada repositorio indica qué está implementado, qué está simulado y qué está diseñado para producción. El código se publica bajo licencia MIT; los materiales de terceros conservan la suya. La lista completa está en [oliverascencio.com/work](https://oliverascencio.com/work/).
 
@@ -49,44 +65,90 @@ Otros prototipos:
 - [frame-orchard](https://github.com/javacachava/frame-orchard): sitio web de un estudio creativo conceptual, con galería y escena 3D opcional.
 - [pixel-oliver](https://github.com/javacachava/pixel-oliver): videojuego de plataformas en Canvas 2D, sin servidor ni motor de juegos externo.
 
-### Tecnologías
+### 🛠️ Tecnologías
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cs&theme=dark" alt="Python, JavaScript, TypeScript, Java y C#" />
+<br>
+<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,fastapi&theme=dark" alt="Node.js, React, Next.js y FastAPI" />
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,git,docker,linux&theme=dark" alt="PostgreSQL, Git, Docker y Linux" />
+
+</div>
 
 - Lenguajes: Python, JavaScript, TypeScript, Java y C#.
 - Desarrollo: Node.js, React, Next.js y FastAPI.
 - Datos y herramientas: SQL, PostgreSQL, Git, Docker y Linux.
 
-### Formación e idiomas
+### 🎓 Formación e idiomas
 
 - Ingeniería en Desarrollo de Software, Universidad Católica de El Salvador (UNICAES): en curso.
 - Técnico Superior Universitario en Ciberseguridad, ESIT: egresado.
 - Español nativo; inglés B1 (EF SET, octubre de 2026).
 
----
+### 📊 Actividad en GitHub
 
-## English
+<div align="center">
 
-Co-founder and CEO of WUJU. Software developer and cybersecurity technician in El Salvador.
+<img src="https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8" alt="Estadísticas de GitHub de Oliver" />
+
+<br>
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8" alt="Lenguajes más usados en GitHub" />
+
+</div>
+
+<br>
+
+</details>
+
+<details name="lang">
+<summary><kbd>🇺🇸&nbsp; English</kbd></summary>
+
+<br>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=Oliver+Ascencio;Software+developer+and+cybersecurity+technician;Co-founder+and+CEO+of+WUJU" alt="Oliver Ascencio" />
+
+<br>
+
+**Software Development · Cybersecurity · Applied Artificial Intelligence**
+
+Co-founder and CEO of [WUJU](https://wuju.dev)  
+📍 El Salvador
+
+<br>
+
+<a href="https://oliverascencio.com/en/"><img src="https://img.shields.io/badge/Portfolio-OliverAscencio.com-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Oliver Ascencio portfolio" /></a>
+<a href="https://wuju.dev"><img src="https://img.shields.io/badge/WUJU-010C1D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WUJU website" /></a>
+<a href="https://www.linkedin.com/in/oliver-ascencio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:oliver.a.ascencio@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+<br>
 
 Secure software and business process automation with artificial intelligence.
 
-- Website: [oliverascencio.com](https://oliverascencio.com/en/)
 - Contact: [oliverascencio.com/en/contact](https://oliverascencio.com/en/contact/)
-- LinkedIn: [oliver-ascencio](https://www.linkedin.com/in/oliver-ascencio/)
-- WUJU: [wuju.dev](https://wuju.dev)
 
-### Areas of work
+---
+
+### 🧭 Areas of work
 
 - **Software development.** Backend applications, APIs and databases.
 - **Cybersecurity.** Application security, access control and technology risk.
 - **Applied artificial intelligence.** Language model integration and data analysis.
 
-### Recent experience
+### 🚀 Recent experience
 
 - **Co-founder and CEO of WUJU** (since January 2026). Management of the company and its initiatives.
 - **StartupSTEM finalist with CuencaOS** (2026). One of five teams out of 37 applications.
 - **Ordering and cash register system for a restaurant** (November 2025 to March 2026). ESIT social service: requirements gathering and development of a point of sale with React and Node.js, with orders synchronized between the front desk and the kitchen, cash control and role-based access.
 
-### Projects
+### 🧪 Projects
 
 Public prototypes with an online demo. Each repository states what is implemented, what is simulated and what is designed for production. The code is published under the MIT license; third-party materials keep their own. The full list is at [oliverascencio.com/en/work](https://oliverascencio.com/en/work/).
 
@@ -108,14 +170,40 @@ Other prototypes:
 - [frame-orchard](https://github.com/javacachava/frame-orchard): website of a conceptual creative studio, with gallery and optional 3D scene.
 - [pixel-oliver](https://github.com/javacachava/pixel-oliver): platform game on Canvas 2D, with no server and no external game engine.
 
-### Technologies
+### 🛠️ Technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,cs&theme=dark" alt="Python, JavaScript, TypeScript, Java and C#" />
+<br>
+<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,fastapi&theme=dark" alt="Node.js, React, Next.js and FastAPI" />
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,git,docker,linux&theme=dark" alt="PostgreSQL, Git, Docker and Linux" />
+
+</div>
 
 - Languages: Python, JavaScript, TypeScript, Java and C#.
 - Development: Node.js, React, Next.js and FastAPI.
 - Data and tools: SQL, PostgreSQL, Git, Docker and Linux.
 
-### Education and languages
+### 🎓 Education and languages
 
 - Software Development Engineering, Universidad Católica de El Salvador (UNICAES): in progress.
 - Higher Technician in Cybersecurity, ESIT: egresado (coursework completed).
 - Spanish (native); English B1 (EF SET, October 2026).
+
+### 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=javacachava&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&icon_color=00B4D8&title_color=00B4D8" alt="Oliver's GitHub statistics" />
+
+<br>
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=javacachava&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00B4D8" alt="Most used languages on GitHub" />
+
+</div>
+
+<br>
+
+</details>
