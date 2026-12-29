@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=Oliver+Ascencio;Desarrollador+de+software+y+técnico+en+ciberseguridad;Cofundador+y+CEO+de+WUJU" alt="Oliver Ascencio" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=28&amp;duration=3000&amp;pause=1500&amp;color=00B4D8&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=45&amp;lines=Oliver+Ascencio%3BDesarrollador+de+software+y+t%C3%A9cnico+en+ciberseguridad%3BCofundador+y+CEO+de+WUJU" alt="Oliver Ascencio" />
 
 <br>
 
@@ -110,7 +110,7 @@ Otros prototipos:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1500&color=00B4D8&center=true&vCenter=true&width=800&height=45&lines=Oliver+Ascencio;Software+developer+and+cybersecurity+technician;Co-founder+and+CEO+of+WUJU" alt="Oliver Ascencio" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=28&amp;duration=3000&amp;pause=1500&amp;color=00B4D8&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=45&amp;lines=Oliver+Ascencio%3BSoftware+developer+and+cybersecurity+technician%3BCo-founder+and+CEO+of+WUJU" alt="Oliver Ascencio" />
 
 <br>
 
